@@ -10,7 +10,7 @@ Otro importante nuevo añadido es el altar de incienso. Este altar se construye 
 # Corails tombstone
 Este mod no tiene wiki, así que voy a intentar tocar todas las partes del mod en esta sección.
 
-Para empezar, gran parte de las mecánicas del mod requieren del sacrificio de un alma perdida. Las almas perdidas vendran a rondar las tumbas que coloques (no cuentan las que dejas al morir). Para craftear esas tumbas requerirás de polvo de alma (que se obtiene matando no-muertos) Y una cabeza de mob. Aparte de los métodos vanilla para obtener cabezas (creeper cargado y esqueletos wither) puedes usar un cleaver del trinkers, contra no muertos tiene una proabilidad de drop del 20%. El mod te dará una cabeza gratis para que puedas hacer tu primera tumba.
+Para empezar, gran parte de las mecánicas del mod requieren del sacrificio de un alma perdida. Las almas perdidas vendran a rondar las tumbas que coloques (no cuentan las que dejas al morir). Para craftear esas tumbas requerirás de polvo de alma (que se obtiene matando no-muertos) y una cabeza de mob. Aparte de los métodos vanilla para obtener cabezas (creeper cargado y esqueletos wither) puedes usar un cleaver del trinkers, contra no muertos tiene una proabilidad de drop del 20%. El mod te dará una cabeza gratis para que puedas hacer tu primera tumba.
 
 Tras matar algunos no muertos y recoger polvo de almas de saldrá el logro de "obtén tu primer punto de muerte". En controles asigna una tecla al menú del mod y desde ahí súbete la característica que más te guste. Luego en ese menú dale a config, cambia el tipo de tumba y dale a guardar para recibir la cabeza gratis para tu primera tumba.
 
