@@ -3,7 +3,9 @@ A comprensive guide ha creado una [una wiki para Bloodmagic](https://minecraftgu
 
 De entrada, la forma de empezar con el mod ya es diferente. En versiones anteriores usábamos los snares y el hellfire para hacer el altar de sangre. En esta versión se hace el altar de entrada y con este se crean los snares y el hellfire. Los snares son muchísimo mas baratos en esta versión, pero sigue funcionando igual que en versiones anteriores.
 
-Entonces en tier 1 empezaríamos con los rituales
+El tema de los rituales también ha cambiado y algunos como el ritual de la noche han pasado a ser arrays de Arcane Ashes, las cuales ya no se hacen en Hellfire sino en la Alchemy table.
+
+Otro importante nuevo añadido es el altar de incienso. Este altar se construye cerca del altar de sangre y su alrededor debe ser adornado con harmonía usando agua, cultivos y bloques que proporciona el mod para esa función. El altar da efecto a jugadores cercanos igual que un beacon provocando que cortarse con su cuchillo ceremonial dé mas sangre.
 
 # Corails tombstone
 Este mod no tiene wiki, así que voy a intentar tocar todas las partes del mod en esta sección.
