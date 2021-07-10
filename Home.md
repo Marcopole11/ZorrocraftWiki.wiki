@@ -3,4 +3,4 @@
 [![](https://i.imgur.com/QivwSCV.png)](https://github.com/Marcopole11/ZorrocraftWiki/wiki/Exploraci%C3%B3n)
 [![](https://i.imgur.com/laMKreq.png)](https://github.com/Marcopole11/ZorrocraftWiki/wiki/Brujer%C3%ADa)
 [![](https://i.imgur.com/n2jsqr2.png)](https://github.com/Marcopole11/ZorrocraftWiki/wiki/Automatizar)
-![](https://i.imgur.com/MWkiD8K.png)
+[![](https://i.imgur.com/MWkiD8K.png)](https://github.com/Marcopole11/ZorrocraftWiki/wiki/Bosses)
