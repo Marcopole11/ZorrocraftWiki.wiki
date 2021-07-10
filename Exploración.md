@@ -19,3 +19,12 @@ En antiguas versiones del pam's existía un bloque llamado "mercado" que te perm
 
 ## Robar máscaras de Barako
 Las tribu de Barako además de adorar a su líder semidios suelen salir de caza. Los grupos de caza aparecen en biomas de sabana y meseta. Al matarlos hay una alta proabilidad de que te suelten su máscara. Estas máscaras otorgan efectos de poción de nivel 1 cuando se llevan puestas.
+
+## Buscar islas Slime
+Tinkers permite trabajar con slime y tiene la sangre coagulada que cubre las funciones del slime en crafteos. Pero además de esto, agrega nuevos tipos de slime, se obtien de los slimes y arboles de las islas slime.
+- Islas de slime (el básico): Se encuentran en medio del océano flotando en el agua
+- Islas de skyslime: Se encuentran flotando en el cielo 
+- Islas de Itchor: Se encuentran en el nether
+- Islas de Enderslime: Estan flotando junto las ciudades del end
+
+Si reunes todos los tipos de slime puedes hacer un libro que muestra las 4 listas de materiales de los libros del mod (pero no incluye la lista de mejoras del primer libro).
