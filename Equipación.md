@@ -20,6 +20,7 @@ Al hacer spawn se os da un libro, este contiene una lista de materiales tier 1 y
 - Los materiales tienen stats diferentes según si se usan para la cabeza o el agarre.
 - Cada material tiene una característica especial y es acumulable.
 - Las juntas no tienen stats, solo la característica.
+
 ¡Un ejemplo práctico, hagamos un pico con materiales tier 1!
 La cabeza claramente será de piedra, tiene los mejores stats para picar rápido.
 En cuanto al agarre:
