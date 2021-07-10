@@ -1,5 +1,4 @@
-
-![](https://i.imgur.com/JbmmUQY.png)
+[![](https://i.imgur.com/JbmmUQY.png)](https://github.com/Marcopole11/ZorrocraftWiki/wiki/Comida)
 ![](https://i.imgur.com/5FINVej.png)
 ![](https://i.imgur.com/QivwSCV.png)
 ![](https://i.imgur.com/laMKreq.png)
