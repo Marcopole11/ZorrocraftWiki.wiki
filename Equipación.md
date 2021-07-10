@@ -33,7 +33,7 @@ Por cada parte de madera o piedra sumará 1 punto en stonebound o cultivated.
 
 Si hacemos un pico con cabeza + junta de piedra y el agarre de madera obtendremos los mismos stats que un pico de piedra de minecraft subiendo su velocidad a 4.2 cuando esté muy gastado.
 Por ultimo queda agregarle mejoras. De base tienen 3 slots de mejora, pero se pueden agregar más.
-Mejoras para picar más rápido:
+Si se quiere picar más rápido:
  - 1 Diamante: mejora varios stats, solo se puede poner esta mejora 1 vez por herramienta
  - 20 pólvora: Los bloques débiles a explosiones se pican más rápido
  - 45 redstone: Aumenta la velocidad de picar una barbaridad
