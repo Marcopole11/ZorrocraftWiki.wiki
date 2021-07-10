@@ -1,0 +1,20 @@
+# Bloodmagic
+A comprensive guide ha creado una [una wiki para Bloodmagic](https://minecraftguides.net/BM/). Varias cosas han cambiado desde entonces. El mod es bastante extenso así que aquí solo resaltaré las diferencias más importantes.
+
+De entrada, la forma de empezar con el mod ya es diferente. En versiones anteriores usábamos los snares y el hellfire para hacer el altar de sangre. En esta versión se hace el altar de entrada y con este se crean los snares y el hellfire. Los snares son muchísimo mas baratos en esta versión, pero sigue funcionando igual que en versiones anteriores.
+
+Entonces en tier 1 empezaríamos con los rituales
+
+# Corails tombstone
+Este mod no tiene wiki, así que voy a intentar tocar todas las partes del mod en esta sección.
+
+Para empezar, gran parte de las mecánicas del mod requieren del sacrificio de un alma perdida. Las almas perdidas vendran a rondar las tumbas que no coloques (no cuentan las que dejas al morir). Para craftear esas tumbas requerirás de polvo de alma (que se obtiene matando no-muertos) Y una cabeza de mob. Aparte de los métodos vanilla para obtener cabezas (creeper cargado y esqueletos wither) puedes usar un cleaver del trinkers, contra no muertos tiene una proabilidad de drop del 20%. El mod te dará una cabeza gratis para que puedas hacer tu primera tumba.
+
+Tras matar algunos no muertos y recoger polvo de almas de saldrá el logro de "obtén tu primer punto de muerte". En controles asigna una tecla al menú del mod y desde ahí súbete la característica que más te guste. Luego en ese menú dale a config, cambia el tipo de tumba y dale a guardar para recibir la cabeza gratis para tu primera tumba.
+
+En cuanto escuches caer un rayo cerca ve a ver tu tumba, si ha sido tu tumba verás que tiene un alma perdida rondando. Ya puedes crear un artefacto del mod y encantarlo con ese alma. Si es de color azul, el alma es fuerte y podrá ser usada 2 veces.
+- Libro de desencantamiento: Permite extraer encantamientos para ponerlos en otros items.
+- Muñeco voodoo: Totem de resurección que solo funciona con un tipo de muerte (varios tipos a elegir).
+- Pergaminos: Otorgan efectos de poción.
+- Pergamino de conocimiento: Guarda tu XP al encantarlo y te la devuelve al usarlo.
+- Tabletas de piedra: Permite teletransportarse, el destino depende de la tableta.
