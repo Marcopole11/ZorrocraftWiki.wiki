@@ -25,9 +25,11 @@ La cabeza claramente será de piedra, tiene los mejores stats para picar rápido
 En cuanto al agarre:
  - Si lo hacemos de piedra picará a 4.4 y durará 104 usos
  - Si lo hacemos de madera picará a 4 y durará 130 usos
+
 Por cada parte de madera o piedra sumará 1 punto en stonebound o cultivated.
  - Stonebound hace que piques más rápido como más gastada esté siendo el máximo 3% por lv. Un pico todo piedra casi gastado del todo pica a 4.8
  - Cultivated hace que el coste de repararlo sea menor.
+
 Si hacemos un pico con cabeza + junta de piedra y el agarre de madera obtendremos los mismos stats que un pico de piedra de minecraft subiendo su velocidad a 2.2 cuando esté muy gastado.
 Por ultimo queda agregarle mejoras. De base tienen 3 slots de mejora, pero se pueden agregar más.
 Mejoras para picar más rápido:
@@ -35,5 +37,6 @@ Mejoras para picar más rápido:
  - 20 pólvora: Los bloques débiles a explosiones se pican más rápido
  - 45 redstone: Aumenta la velocidad de picar una barbaridad
  - 36 prismarine: Picar bajo el agua te acelera en lugar de ralentizarte
+
 No es necesario reunir esas cantidades, es el total que te caben en 1 slot de mejora pero si el slot está medio lleno afectan a mitad de potencia.
 Si usamos 1 slot de mejora con el pico de cabeza + junta de piedra y el agarre de madera metiendo 45 de redstone, ahora nuestro pico pica a 9 (como uno de netherite) pero como es de piedra no obtendrás loot de bloques que requieran un material superior. Por ejemplo, no puedes usarlo para picar ores de oro que requieren uno de hierro.
