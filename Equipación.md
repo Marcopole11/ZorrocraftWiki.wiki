@@ -4,6 +4,7 @@ El modpack agrega varios mods que permiten conseguir más de un lingote:
  - Un pequeño goblin ambulante aparece en ocasiones y te ofrece cambiar los ores por 2 lingotes (hierro) o 1.5 (oro).
  - Create con el crusher te permite sacar una cantidad aleatória de entre 1 y 5 lingotes de cada ore.
  - Bloodmagic te permite sacar 3 lingotes de cada ore y conseguir algo de corrupt dust en el proceso.
+ - Tinker's the permite recuperar los materiales invertidos en las herramientas y armaduras vanilla.
 
 ## Puedes hacerte armadura con cobble!
 Con More Vanilla armors puedes hacerte armaduras con varios materiales.
