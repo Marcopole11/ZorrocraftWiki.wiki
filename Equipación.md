@@ -21,7 +21,7 @@ Al hacer spawn se os da un libro, este contiene una lista de materiales tier 1 y
 - Cada material tiene una característica especial y es acumulable.
 - Las juntas no tienen stats, solo la característica.
 
-Para hacer las partes requerirás una mesa de "parte builder" y cargarla de Pattern, para unirlas, agregar mejoras y reparar requerirás una mesa Tinker's station.
+Para hacer las partes requerirás una mesa de Part builder y cargarla de Pattern, para unirlas, agregar mejoras y reparar requerirás una mesa Tinker's station.
 
 **¡Un ejemplo práctico, hagamos un pico con materiales tier 1!**
 La cabeza claramente será de piedra, tiene los mejores stats para picar rápido.
