@@ -33,3 +33,6 @@ Si reunes todos los tipos de slime puedes hacer un libro que muestra las 4 lista
 Este viene en el Vanilla de Minecraft y normalmente no es importante ya que los drops solo sirven para decorar. No suena _worth it_ para lo que cuesta cargarse a esos bichos.
 
 Con mods cambia la cosa, si te encuentras a un goblin de fuego en el nether puedes comprarle pociones de Dolphin grace para que sea más fácil moverse bajo el agua. Los drops de prismarine són útiles como materia prima en create o para la mejora de prismarine del Tinker's.
+
+## Atrapar un blaze
+No es fácil encontrar una fortaleza, y como de costumbre nuestro objetivo principal son blaze. Pero esta vez no se trata de matarlos y esperar el drop, sino de ir con jaulas y atrapar un par.
