@@ -19,6 +19,6 @@ Tras matar algunos no muertos y recoger polvo de almas de saldrá el logro de "o
 En cuanto escuches caer un rayo cerca ve a ver tu tumba, si ha sido tu tumba verás que tiene un alma perdida rondando. Ya puedes crear un artefacto del mod y encantarlo con ese alma. Si es de color azul, el alma es fuerte y podrá ser usada 2 veces.
 - Libro de desencantamiento: Permite extraer encantamientos para ponerlos en otros items.
 - Muñeco voodoo: Totem de resurección que solo funciona con un tipo de muerte (varios tipos a elegir).
-- Pergaminos: Otorgan efectos de poción.
+- Pergaminos: Otorgan efectos de poción especiales del mod.
 - Pergamino de conocimiento: Guarda tu XP al encantarlo y te la devuelve al usarlo.
 - Tabletas de piedra: Permite teletransportarse, el destino depende de la tableta.
