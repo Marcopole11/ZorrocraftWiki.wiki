@@ -32,4 +32,4 @@ Si reunes todos los tipos de slime puedes hacer un libro que muestra las 4 lista
 ## Templo de agua
 Este viene en el Vanilla de Minecraft y normalmente no es importante ya que los drops solo sirven para decorar. No suena _worth it_ para lo que cuesta cargarse a esos bichos.
 
-Con mods cambia la cosa, si te encuentras a un goblin de fuego en el nether puedes comprarle pociones de Dolphin grace. Los drops de prismarine són útiles como materia prima en create o para la mejora de prismarine del Tinker's.
+Con mods cambia la cosa, si te encuentras a un goblin de fuego en el nether puedes comprarle pociones de Dolphin grace Para que sea más fácil moverse bajo el agua. Los drops de prismarine són útiles como materia prima en create o para la mejora de prismarine del Tinker's.
