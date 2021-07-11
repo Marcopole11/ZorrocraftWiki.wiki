@@ -22,3 +22,24 @@ En cuanto escuches caer un rayo cerca ve a ver tu tumba, si ha sido tu tumba ver
 - Pergaminos: Otorgan efectos de poción especiales del mod.
 - Pergamino de conocimiento: Guarda tu XP al encantarlo y te la devuelve al usarlo.
 - Tabletas de piedra: Permite teletransportarse, el destino depende de la tableta.
+
+Los puntos de muerte son base para avanzar en el mod, por ejemplo para encantar los muñeco voodo con los diferentes tipos de muerte se requieren subir el perk de voodoo. Estos se obtienen llenando la barra de conocimiento de muerte que se encuentra en el menú del mod. Esta barra aumenta cada vez que se usa alguno de los objetos de la lista anterior o se completa alguno de los logros del mod.
+
+Los perks que elijas con estos puntos de muerte pueden ser reseteados usando el Ânkh of pray en una tumba con alma, consumirá el alma para hacerlo.
+Funciona estando en cooldown.
+
+El Ânkh of pray puede ser usado para convertir aldeanos zombie y otorgarles protección. Hacerlo no consume almas, pero **tiene un cooldown de 3 horas.**
+
+Además de los puntos de muerte, está el alineación, que puede ser buena o malvada. Esto afecta a algunos perks por ejemplo, para proteger aldeanos se requiere un alineación buena, pero si tu alineación no es malvada, usar un item encantado con Plague Bringer puede hacer que otorgue el efecto negativo a ambos en lugar de solo tu enemigo.
+
+Puedes inclinar tu alineación al bién mediante...
+ - Matar a zombies y pillagers que pertenezcan a una raid
+ - Revivir un aldeano zombie con el Ânkh of pray
+ - Proteger un aldeano con el Ânkh of pray
+ - Soltar un alma por pura caridad orando al lado de la tumba con el Ânkh of pray (pierdes el alma y activa el cooldown)
+
+Y puedes inclinar tu alineación al mal mediante...
+ - Matar aldeanos
+ - Usar una tableta de cupidity no arcana
+
+Las tabletas arcanas tienen efectos diferentes a las tabletas normales, cuando alcances cierta cantidad de puntos de muerte. Si usas una tableta sobre una tumba con orbe azul (que contiene 2 almas) consumirá ambas almas y hará que la tableta sea arcana.
