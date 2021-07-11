@@ -11,4 +11,4 @@ En biomas de meseta o sábana puedes encontrar una aldea de la tribu de Bakako. 
 Puedes adentrarte a la aldea de forma amigable usando una máscara robada y llegar hasta Bakako, con quién puedes intercambiar o enfrontarte como batalla de Boss.
 
 # Frostmaw dormido
-En biomas nevados, en la superficie, puedes encontrar a esta criatura durmiendo sosteniendo un artefacto. Si lo quieres deberás retarle a muerte.
+En biomas nevados, en la superficie, puedes encontrar a esta criatura durmiendo sosteniendo un artefacto mágico. Si lo quieres deberás retarle a muerte.
