@@ -8,7 +8,7 @@ Si colocas infested barbage harán spawn ratas de plaga y estas infectaran a las
 - Esencia de plaga (usado en varios crafteos)
 - Tomo de plaga (se usa para invocar un Boss)
 
-Por el mundo aparece un mob difícil de encontrar llamado Pied Piper. Al matarlo puede dar de 0 a 3 pues wool con ls que hacer pied garbage. Si logras hacer un bloque de estos y ponerlo en tu granja, obtendrás:
+Por el mundo aparece un mob difícil de encontrar llamado Pied Piper. Al matarlo puede dar de 0 a 3 pues wool con la que hacer pied garbage. Si logras hacer un bloque de estos y ponerlo en tu granja, obtendrás:
 - Pied wool
 - Cuero
 - Carne de rata
