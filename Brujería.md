@@ -36,7 +36,6 @@ Puedes inclinar tu alineación al bién mediante...
  - Matar a zombies y pillagers que pertenezcan a una raid
  - Revivir un aldeano zombie con el Ânkh of pray
  - Proteger un aldeano con el Ânkh of pray
- - Soltar un alma por pura caridad orando al lado de la tumba con el Ânkh of pray (pierdes el alma y activa el cooldown)
 
 Y puedes inclinar tu alineación al mal mediante...
  - Matar aldeanos
