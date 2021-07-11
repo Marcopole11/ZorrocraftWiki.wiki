@@ -29,6 +29,12 @@ Tinkers permite trabajar con slime y tiene la sangre coagulada que cubre las fun
 
 Si reunes todos los tipos de slime puedes hacer un libro que muestra las 4 listas de materiales de los libros del mod (pero no incluye la lista de mejoras del primer libro).
 
+## Espada fantasmal
+La espada fantasmal tiene la habilidad de crear hondas que atraviesan bloques.
+Para crearla se requiere un lingote fantasmal y una espada de hueso de dragón.
+Puedes conseguir hueso de dragón sin enfrontarte a uno saqueando un cadáver de dragón, se pueden encontrar en desierto.
+Para el lingote fantasmal debes encontrar un cementerio, en el aparecen fantasmas que tienen ese lingote como drop raro. Si obtienes suficiente ectoplasma puedes hacer tierra encantada y seguir matando en casa.
+
 ## Templo de agua
 Este viene en el Vanilla de Minecraft y normalmente no es importante ya que los drops solo sirven para decorar. No suena _worth it_ para lo que cuesta cargarse a esos bichos.
 
