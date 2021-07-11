@@ -10,7 +10,7 @@ El tema de los rituales también ha cambiado y algunos como el ritual de la noch
 Otro importante nuevo añadido es el altar de incienso. Este altar se construye cerca del altar de sangre y su alrededor debe ser adornado con harmonía usando agua, cultivos y bloques que proporciona el mod para esa función. El altar da efecto a jugadores cercanos igual que un beacon provocando que cortarse con su cuchillo ceremonial dé mas sangre.
 
 # Corails tombstone
-Este mod no tiene wiki, así que voy a intentar tocar todas las partes del mod en esta sección.
+Este mod no tiene wiki, así que voy a intentar tocar todas las partes del mod en esta sección. El mod viene con una guia ingame que se encuentra en el menú del mod en el botón de Compendium, pero algunas partes están poco explicadas o dan mucho que entender.
 
 Para empezar, gran parte de las mecánicas del mod requieren del sacrificio de un alma perdida. Las almas perdidas vendran a rondar las tumbas que coloques (no cuentan las que dejas al morir). Para craftear esas tumbas requerirás de polvo de alma (que se obtiene matando no-muertos) y una cabeza de mob. Aparte de los métodos vanilla para obtener cabezas (creeper cargado y esqueletos wither) puedes usar un cleaver del trinkers, contra no muertos tiene una proabilidad de drop del 20%. El mod te dará una cabeza gratis para que puedas hacer tu primera tumba.
 
