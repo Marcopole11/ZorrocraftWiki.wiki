@@ -42,3 +42,5 @@ Y puedes inclinar tu alineación al mal mediante...
  - Usar una tableta de cupidity no arcana
 
 Las tabletas arcanas tienen efectos diferentes a las tabletas normales, cuando alcances cierta cantidad de puntos de muerte. Si usas una tableta sobre una tumba con orbe azul (que contiene 2 almas) consumirá ambas almas y hará que la tableta sea arcana.
+
+El mod también permite crear un receptáculo que atrapará el alma de tu mascota en caso de que muera, la alimentará con tu esencia vital y cuando esté lo suficiente recuperada te permitirá resucitarla usando el Ânkh of pray (activa el cooldown).
