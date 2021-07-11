@@ -28,3 +28,8 @@ Tinkers permite trabajar con slime y tiene la sangre coagulada que cubre las fun
 - Islas de Enderslime: Estan flotando junto las ciudades del end
 
 Si reunes todos los tipos de slime puedes hacer un libro que muestra las 4 listas de materiales de los libros del mod (pero no incluye la lista de mejoras del primer libro).
+
+## Templo de agua
+Este viene en el Vanilla de Minecraft y normalmente no es importante ya que los drops solo sirven para decorar. No suena _worth it_ para lo que cuesta cargarse a esos bichos.
+
+Con mods cambia la cosa, si te encuentras a un goblin de fuego en el nether puedes comprarle pociones de Dolphin grace. Los drops de prismarine són útiles como materia prima en create o para la mejora de prismarine del Tinker's.
