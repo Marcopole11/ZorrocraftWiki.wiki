@@ -14,5 +14,5 @@ Puedes adentrarte a la aldea de forma amigable usando una máscara robada y lleg
 En biomas nevados, en la superficie, puedes encontrar a esta criatura durmiendo sosteniendo un artefacto mágico. Si lo quieres deberás retarle a muerte.
 
 # Cueva del cíclope
-Los cíclope se encuentran en su cueva acumulando ovejas. Su drop es un ojo al sostenerlo aterra dando efecto de debilidad a criaturas de alrededor. Tiene una probabilidad de drop del 50%.
+Los cíclope se encuentran en su cueva acumulando ovejas. Su drop es un ojo que al sostenerlo aterra dando efecto de debilidad a criaturas de alrededor. Tiene una probabilidad de drop del 50%.
 El cíclope tiene más Lore que otros Boss del mod, [más información en la wiki.](https://ice-and-fire-mod.fandom.com/wiki/Cyclops)
