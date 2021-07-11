@@ -18,7 +18,7 @@ Por el mundo aparece un mob difícil de encontrar llamado Pied Piper. Al matarlo
 - El sombrero o flauta
 - Los discos de música del mod
 
-## materiales renovables
+## Materiales renovables
 Los mods agregan nuevas formas de conseguir materiales y algunas haciendo renovables los que no lo eran.
  - **Hierro, oro y diamante vía aldeanos:** Con Tinker's puedes fundir las herramientas que venden los aldeanos para obtener de nuevo materia prima
  - **Arena, arcilla y grava:** Con el molino de create puedes crear cantidades insanas de grava y si haces el crusher puedes producir también arena y arcilla.
