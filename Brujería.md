@@ -1,5 +1,7 @@
 # Bloodmagic
-A comprensive guide ha creado una [una wiki para Bloodmagic 1.12.2](https://minecraftguides.net/BM/). Varias cosas han cambiado desde entonces. El mod es bastante extenso así que aquí solo resaltaré las diferencias más importantes.
+A comprensive guide ha creado una [una wiki para Bloodmagic 1.12.2](https://minecraftguides.net/BM/). Varias cosas han cambiado desde entonces.
+
+Podéis conseguir una guía ingame juntando un bloque de cristal con un libro.El mod es bastante extenso así que aquí solo resaltaré las diferencias más importantes respecto a la 1.12.2.
 
 De entrada, la forma de empezar con el mod ya es diferente. En versiones anteriores usábamos los snares y el hellfire para hacer el altar de sangre. En esta versión se hace el altar de entrada y con este se crean los snares y el hellfire. Los snares son muchísimo mas baratos en esta versión, pero sigue funcionando igual que en versiones anteriores.
 
